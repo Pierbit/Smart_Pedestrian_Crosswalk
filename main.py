@@ -10,7 +10,8 @@ def main():
 
     try:
         while True:
-            print("DO YOUR THINGS")
+            crosswalk.manage_crosswalk()
+            time.sleep(0.05)
     except KeyboardInterrupt:
         print("\nShutting down Smart Crosswalk safely...")
     finally:
